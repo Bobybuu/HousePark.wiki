@@ -50,7 +50,8 @@ json
     "access": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9..."
   }
 }
-Property Endpoints (Coming Soon)
+
+Property Endpoints
 http
 GET /api/properties/
 GET /api/properties/{id}/
