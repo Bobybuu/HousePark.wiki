@@ -123,7 +123,7 @@ GRANT ALL PRIVILEGES ON DATABASE housepark_prod TO housepark_user;
 # Install Python and dependencies
 sudo apt install python3-pip python3-venv
 Deployment with Gunicorn & Nginx
-bash
+
 # Install Gunicorn
 pip install gunicorn
 
@@ -152,7 +152,6 @@ text
 ### **3. User Guides Page**
 **Title:** `User-Guides`
 
-```markdown
 # 👥 User Guides
 
 ## For Property Buyers
@@ -214,7 +213,7 @@ markdown
 ## Common Issues & Solutions
 
 ### Database Connection Issues
-```bash
+
 # Check if PostgreSQL is running
 sudo systemctl status postgresql
 
@@ -229,14 +228,14 @@ rm -rf users/migrations/__pycache__
 python manage.py makemigrations users
 python manage.py migrate
 Static Files Not Loading
-bash
+
 # Collect static files
 python manage.py collectstatic
 
 # Check static configuration in settings.py
 # Verify STATIC_ROOT and STATIC_URL are set correctly
 Module Import Errors
-bash
+
 # Check if all packages are installed
 pip install -r requirements.txt
 
@@ -258,7 +257,7 @@ Browser Console: Look for JavaScript errors
 
 Development Server Issues
 Port Already in Use
-bash
+
 # Find process using port 8000
 sudo lsof -t -i tcp:8000
 
@@ -268,7 +267,6 @@ sudo kill -9 $(sudo lsof -t -i tcp:8000)
 # Or use different port
 python manage.py runserver 8001
 Migration Conflicts
-bash
 # Reset migrations (development only)
 find . -path "*/migrations/*.py" -not -name "__init__.py" -delete
 find . -path "*/migrations/*.pyc" -delete
@@ -296,12 +294,10 @@ Contact: c43057772@gmail.com
 
 WhatsApp: +254703274032
 
-text
 
 ### **5. Contributing Guide Page**
 **Title:** `Contributing-Guide`
 
-```markdown
 # 🤝 Contributing Guide
 
 ## How to Contribute
@@ -322,7 +318,6 @@ text
 ## Code Standards
 
 ### Python/Django
-```python
 # ✅ Good - Descriptive names, docstrings
 class PropertyListView(APIView):
     """Handle property listing operations."""
@@ -340,7 +335,6 @@ class propList(APIView):
         s = PropertySerializer(p, many=True)
         return Response(s.data)
 Commit Messages
-bash
 # Format: type(scope): description
 
 # Examples:
@@ -361,7 +355,6 @@ No breaking changes introduced
 All tests pass
 
 PR Template
-markdown
 ## Description
 Brief description of changes...
 
@@ -374,7 +367,7 @@ Fixes #issue_number
 - [ ] All existing tests pass
 
 ## Screenshots
-[If applicable]
+
 Development Setup
 See [[Development-Setup]] for detailed instructions.
 
@@ -384,18 +377,3 @@ Small questions: Direct PR
 Medium features: Email discussion
 
 Major changes: WhatsApp/Email planning
-
-text
-
-## 🚀 How to Add These Pages
-
-### **Step-by-Step:**
-1. **Go to your wiki:** `https://github.com/Bobybuu/HousePark/wiki`
-2. **Click "New Page"** in the sidebar
-3. **Copy-paste** each page content above
-4. **Click "Create page"**
-5. **Repeat** for all 5 pages
-
-### **Your Complete Wiki Structure:**
-
-
